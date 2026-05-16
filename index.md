@@ -7,6 +7,8 @@ I’m writing a book called Unpractical Decisions, focused on the decisions lead
 
 After years leading engineers and data scientists to create value from complex information, I’ve developed a perspective that bridges theory and practice. Whether you’re shaping strategy, hiring mission-critical roles, or deciding when to pivot or persevere, my approach gives you a sharper, faster way to decide.
 
+I also founded [gammasig.com](https://gammasig.com/) to help hedge funds and retail investors make better investment decisions.
+
 
 ## Fields of interest
 
@@ -27,8 +29,6 @@ ___
 
 * Follow my work on [Substack](https://unpracticaldecisions.substack.com/)
 * We can connect on [LinkedIn](https://www.linkedin.com/in/adrienmogenet)
+* Check out my (pretty old now) [open source contributions](oss.html)
 * Book me on [Mentorcruise](https://mentorcruise.com/mentor/adrienmogenet/)
 * Email: `adrien [at] mogenet.me`
-
-
-
