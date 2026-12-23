@@ -1,5 +1,7 @@
 # Adrien Mogenet
 
+I invest in early-stage businesses strengthened by AI, not commoditised by it. If you're a founder or an investor, visit [Mogenet Ventures](https://mogenet.ventures/) to learn more.
+
 
 ## How can I help? 
 
