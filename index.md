@@ -1,36 +1,28 @@
 # Adrien Mogenet
 
-I invest in early-stage businesses strengthened by AI, not commoditised by it. If you're a founder or an investor, visit [Mogenet Ventures](https://mogenet.ventures/) to learn more.
+I'm an AI and data science leader at Indeed. My work focuses on decision-making under uncertainty, from large-scale operational optimisation to strategy and capital allocation.
 
+I've built and led multidisciplinary AI and data science teams solving complex operational problems at scale. I also serve as a non-executive director at Baltic Creative CIC.
 
-## How can I help? 
+## What I work on
 
-I’m writing a book called Unpractical Decisions, focused on the decisions leaders struggle with most—the ones where stakes are high, information is ambiguous, and choices feel tangled. My aim is to help founders, executives, and boards cut through that fog using a blend of clear thinking, behavioral science, and practical experience.
+**[Mogenet Ventures](https://mogenet.ventures/).** I invest in early-stage businesses strengthened by AI, not commoditised by it, and work with founders on decision-making and execution.
 
-After years leading engineers and data scientists to create value from complex information, I’ve developed a perspective that bridges theory and practice. Whether you’re shaping strategy, hiring mission-critical roles, or deciding when to pivot or persevere, my approach gives you a sharper, faster way to decide.
+**[GammaSig](https://gammasig.com/).** Building tools for equity research, market intelligence and quantitative risk analysis.
 
-I also founded [gammasig.com](https://gammasig.com/) to help hedge funds and retail investors make better investment decisions.
-
+**[Unpractical Decisions](https://unpracticaldecisions.substack.com/).** Writing a book and essays about high-stakes decision-making under uncertainty.
 
 ## Fields of interest
 
-I’m especially interested in complex decision challenges in areas such as:
+- Decision science and operations research
+- AI in complex economic systems
+- Capital allocation and investment
+- Forecasting and quantitative risk management
+- Organisational decision-making and governance
 
-* Applying AI to create meaningful global impact
-* Designing policies to address the climate crisis
-* Improving group decision-making within organizations
-* Economic and strategic decisions (auction theory, game theory)
-* Decision-making at the board and governance level
-* Large-scale moral and ethical trade-offs
-* High-stakes decisions in early-stage startups
+## Elsewhere
 
-___
-
-
-## Social
-
-* Follow my work on [Substack](https://unpracticaldecisions.substack.com/)
-* We can connect on [LinkedIn](https://www.linkedin.com/in/adrienmogenet)
-* Check out my (pretty old now) [open source contributions](oss.html)
-* Book me on [Mentorcruise](https://mentorcruise.com/mentor/adrienmogenet/)
-* Email: `adrien [at] mogenet.me`
+- [LinkedIn](https://www.linkedin.com/in/adrienmogenet)
+- [Open source contributions](oss.html)
+- [MentorCruise](https://mentorcruise.com/mentor/adrienmogenet/)
+- Email: `adrien [at] mogenet.me`
